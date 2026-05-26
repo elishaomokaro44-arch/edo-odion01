@@ -6,15 +6,15 @@ app.use(express.static("public"));
 app.set("view engine", "ejs");
 
 app.get("/", (req, res) => {
-  res.render("index.ejs");
+  res.render("index.");
 });
 
 app.get("/difference", (req, res) => {
-  res.render("difference.ejs");
+  res.render("difference");
 });
 
 app.get("/invasion", (req, res) => {
-  res.render("invasion.ejs");
+  res.render("invasion");
 });
 
 const port = process.env.PORT || 3000;

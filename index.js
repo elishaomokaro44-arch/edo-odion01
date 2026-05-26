@@ -17,4 +17,11 @@ app.get("/invasion", (req, res) => {
   res.render("invasion.ejs");
 });
 
+const port = process.env.PORT || 3000;
+app.listen(port, () => {
+  console.log(`Server running on port ${port}`);
+
+
+});
+
 export default app;
